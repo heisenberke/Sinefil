@@ -1,0 +1,420 @@
+{
+  "carts": {
+    "user_11": {
+      "data": null,
+      "subcollections": {
+        "items": {
+          "XLWxhQEaouu93fDHdWzr": {
+            "data": {
+              "quantity": 1,
+              "movieId": "XLWxhQEaouu93fDHdWzr"
+            },
+            "subcollections": {}
+          }
+        }
+      }
+    },
+    "user_6": {
+      "data": null,
+      "subcollections": {
+        "items": {
+          "Rq97ee9vV3QjYYMh6bxS": {
+            "data": {
+              "movieId": "Rq97ee9vV3QjYYMh6bxS",
+              "quantity": 4
+            },
+            "subcollections": {}
+          }
+        }
+      }
+    },
+    "user_9": {
+      "data": null,
+      "subcollections": {
+        "items": {
+          "c8gnbAgXQFHQxVIWX56p": {
+            "data": {
+              "quantity": 1,
+              "movieId": "c8gnbAgXQFHQxVIWX56p"
+            },
+            "subcollections": {}
+          }
+        }
+      }
+    }
+  },
+  "deletedUsers": {
+    "user_12": {
+      "data": {
+        "deletedAt": {
+          "_seconds": 1796550267,
+          "_nanoseconds": 87000000
+        }
+      },
+      "subcollections": {}
+    }
+  },
+  "movies": {
+    "2O64bmm24ApSSAQSTyva": {
+      "data": {
+        "posterUrl": "https://image.tmdb.org/t/p/w500/74hLDKjD5aGYOotO6esUVaeISa2.jpg",
+        "price": 449.9,
+        "isPublished": true,
+        "genre": "Dram, Komedi, Savaş",
+        "description": "İkinci Dünya Savaşı sırasında Guido, küçük oğlunu savaşın acı gerçeklerinden korumak için hayal gücünü ve mizahını kullanır. Film, en zor koşullarda bile sevginin, umudun ve fedakârlığın gücünü anlatır.",
+        "title": "Life Is Beautiful",
+        "stock": 20
+      },
+      "subcollections": {}
+    },
+    "7NS5NEpokWE8QxgPYhlS": {
+      "data": {
+        "price": 429.9,
+        "isPublished": true,
+        "genre": "Suç, Dram, Gerilim",
+        "description": "New York'ta yalnız bir hayat süren Léon, ailesini kaybeden Mathilda'ya yardım eder. Birbirinden tamamen farklı hayatlara sahip iki karakter arasında zamanla güçlü bir dostluk gelişir.",
+        "title": "Léon: The Professional",
+        "stock": 16,
+        "posterUrl": "https://image.tmdb.org/t/p/original/ciQd4xbpS3fentPKHJmohZL9ZJJ.jpg"
+      },
+      "subcollections": {}
+    },
+    "PZgq2bqBb5MqJv30mCe5": {
+      "data": {
+        "posterUrl": "https://image.tmdb.org/t/p/w500/wKn7AJw730emlmzLSmJtzquwaeW.jpg",
+        "price": 299.9,
+        "isPublished": true,
+        "genre": "Komedi, Dram",
+        "description": "Küçük Olive'in bir güzellik yarışmasına katılma hayali, birbirinden farklı karakterlere sahip ailesini eski bir minibüsle uzun bir yolculuğa çıkarır. Bu yolculuk boyunca aile üyeleri hayatın, başarının ve mutluluğun gerçek anlamını keşfeder",
+        "title": "Little Miss Sunshine",
+        "stock": 12
+      },
+      "subcollections": {}
+    },
+    "Rq97ee9vV3QjYYMh6bxS": {
+      "data": {
+        "title": "The Godfather",
+        "genre": "Suç,Dram",
+        "stock": 12,
+        "price": 500,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/3bhkrj58Vtu7enYsRolD1fZdja1.jpg",
+        "isPublished": true
+      },
+      "subcollections": {}
+    },
+    "TtLcFsxOMV97Y0v6x9AW": {
+      "data": {
+        "posterUrl": "https://image.tmdb.org/t/p/w500/8VG8fDNiy50H4FedGwdSVUPoaJe.jpg",
+        "price": 449.9,
+        "isPublished": true,
+        "genre": "Dram, Fantastik, Suç",
+        "description": "Bir hapishanede gardiyan olarak çalışan Paul Edgecomb'un hayatı, olağanüstü yeteneklere sahip gizemli mahkûm John Coffey ile tanışmasıyla değişir. Film, adalet, merhamet ve insanlık üzerine etkileyici bir hikâye anlatır.",
+        "title": "The Green Mile",
+        "stock": 15
+      },
+      "subcollections": {}
+    },
+    "XLWxhQEaouu93fDHdWzr": {
+      "data": {
+        "title": "Interstellar",
+        "genre": "Bilim Kurgu",
+        "price": 349.9,
+        "isPublished": true,
+        "description": "Dünya'nın yaşanabilirliğini giderek kaybettiği bir gelecekte, eski NASA pilotu Cooper ve bir grup astronot, insanlığın hayatta kalabileceği yeni bir gezegen bulmak için uzaya çıkar. Solucan deliğinden geçerek bilinmeyen dünyaları keşfeden ekip, zamanın ve uzayın sınırlarını zorlayan olaylarla karşılaşır. Christopher Nolan'ın yönetmenliğini üstlendiği film; bilim, zaman, aile bağları ve insanlığın hayatta kalma mücadelesini etkileyici bir hikâyeyle birleştiriyor.",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg",
+        "stock": 15
+      },
+      "subcollections": {}
+    },
+    "YGwXW0Fs4eN3ySfx5n41": {
+      "data": {
+        "posterUrl": "https://image.tmdb.org/t/p/w500/eWdyYQreja6JGCzqHWXpWHDrrPo.jpg",
+        "price": 399.9,
+        "genre": "Komedi, Dram, Macera",
+        "description": "Avrupa'nın ünlü bir otelinde görev yapan Mösyö Gustave ve genç yardımcısı Zero, değerli bir tablonun miras bırakılmasıyla kendilerini gizemli ve eğlenceli bir maceranın içinde bulurlar.",
+        "title": "The Grand Budapest Hotel",
+        "stock": 15,
+        "isPublished": true
+      },
+      "subcollections": {}
+    },
+    "c8gnbAgXQFHQxVIWX56p": {
+      "data": {
+        "posterUrl": "https://image.tmdb.org/t/p/w500/oTKduWL2tpIKEmkAqF4mFEAWAsv.jpg",
+        "price": 379.9,
+        "isPublished": true,
+        "genre": "Romantik, Komedi",
+        "description": "Paris'te yaşayan hayalperest Amélie, çevresindeki insanların hayatlarını küçük iyiliklerle değiştirmeye karar verir. Başkalarının mutluluğu için çabalarken kendi mutluluğunu ve aşkı keşfetmeye başlar.",
+        "title": "Amélie",
+        "stock": 14
+      },
+      "subcollections": {}
+    },
+    "c9iSV3lKsUTafwdFGEBa": {
+      "data": {
+        "posterUrl": "https://image.tmdb.org/t/p/w500/d5NXSklXo0qyIYkgV94XAgMIckC.jpg",
+        "price": 449.9,
+        "isPublished": true,
+        "genre": "Bilim Kurgu, Macera",
+        "description": "Paul Atreides, ailesinin ve halkının geleceğini korumak için evrenin en değerli kaynağına ev sahipliği yapan Arrakis gezegenine gider. Tehlikelerle dolu bu çöl gezegeninde kaderiyle yüzleşmek zorunda kalır.",
+        "title": "Dune",
+        "stock": 20
+      },
+      "subcollections": {}
+    },
+    "qdsUBTgTH8VUEmyh8BhK": {
+      "data": {
+        "posterUrl": "https://image.tmdb.org/t/p/w500/bUeiwBQdupBLQthMCHKV7zv56uv.jpg",
+        "price": 349.9,
+        "isPublished": true,
+        "genre": "Suç, Dram, Gerilim",
+        "description": "Genç polis memuru Jake Hoyt, Los Angeles'taki ilk narkotik görevinde deneyimli dedektif Alonzo Harris ile çalışmaya başlar. Gün boyunca karşılaştığı olaylar, adalet ve ahlak konusundaki düşüncelerini sorgulamasına neden olur.",
+        "title": "Training Day",
+        "stock": 18
+      },
+      "subcollections": {}
+    }
+  },
+  "orders": {
+    "order_1": {
+      "data": {
+        "userId": "user_9",
+        "createdAt": {
+          "_seconds": 1796511300,
+          "_nanoseconds": 517000000
+        },
+        "status": "pending",
+        "totalAmount": 1049.6999999999998,
+        "stockDeducted": false,
+        "items": [
+          {
+            "unitPrice": 349.9,
+            "quantity": 3,
+            "subtotal": 1049.6999999999998,
+            "movieId": "XLWxhQEaouu93fDHdWzr",
+            "title": "Interstellar"
+          }
+        ]
+      },
+      "subcollections": {}
+    },
+    "order_2": {
+      "data": {
+        "userId": "user_9",
+        "createdAt": {
+          "_seconds": 1795985446,
+          "_nanoseconds": 525000000
+        },
+        "status": "delivered",
+        "totalAmount": 1699.8,
+        "items": [
+          {
+            "unitPrice": 500,
+            "quantity": 2,
+            "subtotal": 1000,
+            "movieId": "Rq97ee9vV3QjYYMh6bxS",
+            "title": "The Godfather"
+          },
+          {
+            "unitPrice": 349.9,
+            "quantity": 2,
+            "subtotal": 699.8,
+            "movieId": "XLWxhQEaouu93fDHdWzr",
+            "title": "Interstellar"
+          }
+        ]
+      },
+      "subcollections": {}
+    },
+    "order_3": {
+      "data": {
+        "userId": "user_11",
+        "createdAt": {
+          "_seconds": 1795354195,
+          "_nanoseconds": 446000000
+        },
+        "status": "delivered",
+        "totalAmount": 849.9,
+        "items": [
+          {
+            "unitPrice": 500,
+            "quantity": 1,
+            "subtotal": 500,
+            "movieId": "Rq97ee9vV3QjYYMh6bxS",
+            "title": "The Godfather"
+          },
+          {
+            "unitPrice": 349.9,
+            "quantity": 1,
+            "subtotal": 349.9,
+            "movieId": "XLWxhQEaouu93fDHdWzr",
+            "title": "Interstellar"
+          }
+        ]
+      },
+      "subcollections": {}
+    },
+    "order_4": {
+      "data": {
+        "userId": "user_6",
+        "createdAt": {
+          "_seconds": 1795341581,
+          "_nanoseconds": 951000000
+        },
+        "status": "pending",
+        "totalAmount": 500,
+        "items": [
+          {
+            "unitPrice": 500,
+            "quantity": 1,
+            "subtotal": 500,
+            "movieId": "Rq97ee9vV3QjYYMh6bxS",
+            "title": "The Godfather"
+          }
+        ]
+      },
+      "subcollections": {}
+    },
+    "order_5": {
+      "data": {
+        "userId": "user_6",
+        "createdAt": {
+          "_seconds": 1795034174,
+          "_nanoseconds": 185000000
+        },
+        "status": "delivered",
+        "totalAmount": 349.9,
+        "items": [
+          {
+            "unitPrice": 349.9,
+            "quantity": 1,
+            "subtotal": 349.9,
+            "movieId": "XLWxhQEaouu93fDHdWzr",
+            "title": "Interstellar"
+          }
+        ]
+      },
+      "subcollections": {}
+    },
+    "order_6": {
+      "data": {
+        "userId": "user_6",
+        "createdAt": {
+          "_seconds": 1795341608,
+          "_nanoseconds": 957000000
+        },
+        "status": "pending",
+        "totalAmount": 849.9,
+        "items": [
+          {
+            "unitPrice": 500,
+            "quantity": 1,
+            "subtotal": 500,
+            "movieId": "Rq97ee9vV3QjYYMh6bxS",
+            "title": "The Godfather"
+          },
+          {
+            "unitPrice": 349.9,
+            "quantity": 1,
+            "subtotal": 349.9,
+            "movieId": "XLWxhQEaouu93fDHdWzr",
+            "title": "Interstellar"
+          }
+        ]
+      },
+      "subcollections": {}
+    }
+  },
+  "users": {
+    "user_1": {
+      "data": {
+        "fullName": "Test Kullanıcı 1",
+        "email": "user_1@example.invalid",
+        "role": "user",
+        "isActive": true
+      },
+      "subcollections": {}
+    },
+    "user_2": {
+      "data": {
+        "fullName": "Test Kullanıcı 2",
+        "email": "user_2@example.invalid",
+        "role": "user",
+        "isActive": true
+      },
+      "subcollections": {}
+    },
+    "user_3": {
+      "data": {
+        "fullName": "Test Kullanıcı 3",
+        "email": "user_3@example.invalid",
+        "role": "user",
+        "isActive": true
+      },
+      "subcollections": {}
+    },
+    "user_4": {
+      "data": {
+        "fullName": "Test Kullanıcı 4",
+        "email": "user_4@example.invalid",
+        "role": "user",
+        "isActive": true
+      },
+      "subcollections": {}
+    },
+    "user_5": {
+      "data": {
+        "fullName": "Test Kullanıcı 5",
+        "email": "user_5@example.invalid",
+        "role": "user",
+        "isActive": true
+      },
+      "subcollections": {}
+    },
+    "user_6": {
+      "data": {
+        "fullName": "Test Yönetici",
+        "email": "user_6@example.invalid",
+        "role": "admin",
+        "isActive": true
+      },
+      "subcollections": {}
+    },
+    "user_7": {
+      "data": {
+        "fullName": "Test Kullanıcı 7",
+        "email": "user_7@example.invalid",
+        "role": "user",
+        "isActive": true
+      },
+      "subcollections": {}
+    },
+    "user_8": {
+      "data": {
+        "fullName": "Test Kullanıcı 8",
+        "email": "user_8@example.invalid",
+        "role": "user",
+        "isActive": true
+      },
+      "subcollections": {}
+    },
+    "user_9": {
+      "data": {
+        "fullName": "Test Kullanıcı 9",
+        "email": "user_9@example.invalid",
+        "role": "user",
+        "isActive": true
+      },
+      "subcollections": {}
+    },
+    "user_10": {
+      "data": {
+        "fullName": "Test Kullanıcı 10",
+        "email": "user_10@example.invalid",
+        "role": "user",
+        "isActive": true
+      },
+      "subcollections": {}
+    }
+  }
+}
