@@ -1,0 +1,24 @@
+*.iml
+.gradle/
+.idea/
+.kotlin/
+**/build/
+.DS_Store
+/captures/
+.externalNativeBuild/
+.cxx/
+
+# Gizli yapılandırma dosyaları
+local.properties
+google-services.json
+serviceAccountKey.json
+*.jks
+*.keystore
+.env
+.env.*
+
+# Firebase özel yedekleri
+sinefil_firestore_backup.json
+
+# Node.js
+node_modules/
