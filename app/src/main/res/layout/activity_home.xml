@@ -1,0 +1,193 @@
+
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black_bg"
+    android:fillViewport="true"
+    android:id="@+id/homeRoot">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Üst başlık -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="SİNEFİL"
+                    android:textColor="@color/gold"
+                    android:textSize="32sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="THE CINEMA COLLECTION"
+                    android:textColor="@color/gray"
+                    android:textSize="10sp"
+                    android:letterSpacing="0.2" />
+
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btnLogout"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:text="Çıkış"
+                android:textColor="@color/gold"
+                android:backgroundTint="@color/card_bg" />
+
+        </LinearLayout>
+
+        <!-- Kullanıcı karşılama -->
+        <TextView
+            android:id="@+id/tvWelcome"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:text="Hoş Geldin!"
+            android:textColor="@color/soft_white"
+            android:textSize="19sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Bir sonraki favori filmini keşfet."
+            android:textColor="@color/gray"
+            android:textSize="14sp" />
+
+        <!-- Arama kutusu -->
+        <EditText
+            android:id="@+id/etSearchMovie"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:layout_marginTop="25dp"
+            android:background="@drawable/input_background"
+            android:hint="Film ara..."
+            android:inputType="text"
+            android:singleLine="true"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:textColor="@color/white"
+            android:textColorHint="@color/gray" />
+
+        <Button
+            android:id="@+id/btnOpenCart"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="18dp"
+            android:backgroundTint="@color/card_bg"
+            android:text="🛒 SEPETİM"
+            android:textColor="@color/gold"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnOpenOrders"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="@color/card_bg"
+            android:text="SİPARİŞLERİM"
+            android:textColor="@color/gold"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnOpenProfile"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="@color/card_bg"
+            android:text="PROFİLİM"
+            android:textColor="@color/gold"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnDiscoverMovies"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="@color/card_bg"
+            android:text="FİLM KEŞFET"
+            android:textColor="@color/gold"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnCinemaNews"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="@color/card_bg"
+            android:text="SİNEMA HABERLERİ"
+            android:textColor="@color/gold"
+            android:textStyle="bold" />
+
+        <!-- Koleksiyon başlığı -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:text="KOLEKSİYONUMUZ"
+            android:textColor="@color/gold"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.08" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:text="Sinemanın unutulmaz eserleri"
+            android:textColor="@color/gray"
+            android:textSize="13sp" />
+
+        <!-- Firestoredan gelecek olan film kartları -->
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerMovies"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:nestedScrollingEnabled="false" />
+
+        <TextView
+            android:id="@+id/tvEmptyMovies"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:gravity="center"
+            android:text="Filmler yükleniyor..."
+            android:textColor="@color/gray"
+            android:textSize="14sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:layout_marginBottom="20dp"
+            android:gravity="center"
+            android:text="SINEFIL • HER FİLM BİR HİKÂYE"
+            android:textColor="@color/gold_dark"
+            android:textSize="11sp"
+            android:letterSpacing="0.12" />
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>
+

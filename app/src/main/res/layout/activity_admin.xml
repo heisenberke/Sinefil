@@ -1,0 +1,93 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/adminRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black_bg"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="SİNEFİL"
+            android:textColor="@color/gold"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:text="YÖNETİM PANELİ"
+            android:textColor="@color/white"
+            android:textSize="28sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvAdminStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Yönetici yetkisi doğrulanıyor..."
+            android:textColor="@color/gray"
+            android:textSize="14sp" />
+
+        <Button
+            android:id="@+id/btnAdminMovies"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="32dp"
+            android:backgroundTint="@color/card_bg"
+            android:enabled="false"
+            android:text="FİLM YÖNETİMİ"
+            android:textColor="@color/gold" />
+
+        <Button
+            android:id="@+id/btnAdminUsers"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="@color/card_bg"
+            android:enabled="false"
+            android:text="KULLANICI YÖNETİMİ"
+            android:textColor="@color/gold" />
+
+        <Button
+            android:id="@+id/btnAdminOrders"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="@color/card_bg"
+            android:enabled="false"
+            android:text="SİPARİŞ YÖNETİMİ"
+            android:textColor="@color/gold" />
+
+        <Button
+            android:id="@+id/btnAdminProfile"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="@color/card_bg"
+            android:enabled="false"
+            android:text="PROFİLİM"
+            android:textColor="@color/gold" />
+
+        <Button
+            android:id="@+id/btnAdminLogout"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="40dp"
+            android:backgroundTint="@color/gold"
+            android:enabled="false"
+            android:text="ÇIKIŞ YAP"
+            android:textColor="@color/black_bg"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+</ScrollView>
